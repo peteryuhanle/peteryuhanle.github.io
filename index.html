@@ -37,7 +37,7 @@
       <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Beijing, China</span>
     </div>
     <div class="hero-actions">
-      <a class="btn primary" href="mailto:peteryuhanle@gmail.com">Get in touch</a>
+      <button class="btn primary" id="copyEmail" type="button" data-email="peteryuhanle@gmail.com">Get in touch</button>
       <a class="btn ghost" href="#projects">View projects</a>
     </div>
   </section>
@@ -148,6 +148,8 @@
   <p>&copy; 2026 Hanle Yu &middot; <a href="mailto:peteryuhanle@gmail.com">peteryuhanle@gmail.com</a></p>
 </footer>
 
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
 <script>
 (function () {
   var KEY = "theme";
@@ -168,6 +170,50 @@
     var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     apply(next);
     try { localStorage.setItem(KEY, next); } catch (e) {}
+  });
+})();
+
+(function () {
+  var copyBtn = document.getElementById("copyEmail");
+  var toast = document.getElementById("toast");
+  if (!copyBtn || !toast) return;
+  var toastTimer = null, labelTimer = null;
+  var LABEL = "Get in touch";
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2200);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy") ? resolve() : reject(new Error("copy failed"));
+      } catch (e) { reject(e); }
+      document.body.removeChild(ta);
+    });
+  }
+
+  copyBtn.addEventListener("click", function () {
+    copyText(copyBtn.getAttribute("data-email")).then(function () {
+      showToast("Email copied \u2713  peteryuhanle@gmail.com");
+      copyBtn.textContent = "Copied \u2713";
+      clearTimeout(labelTimer);
+      labelTimer = setTimeout(function () { copyBtn.textContent = LABEL; }, 2200);
+    }).catch(function () {
+      showToast("Copy failed \u2014 peteryuhanle@gmail.com");
+    });
   });
 })();
 </script>
