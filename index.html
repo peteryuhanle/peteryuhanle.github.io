@@ -1,173 +1,152 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+<head>
 <title>Hanle Yu Personal Webpage</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/w3.css">
+<meta name="description" content="Hanle Yu — Engineer. Electrical Engineering graduate focused on embedded systems, Arduino-based automation and hardware design.">
 <link rel="stylesheet" href="/css/own.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<style>
-html,body,h1,h2,h3,h4,h5,h6 {font-family: "Times New Roman"}
-</style>
-<body class="w3-white">
-  
-<!-- Links (sit on top) -->
-<div class="w3-top">
-  <div class="w3-row w3-padding w3-teal">
-    <a href="index.html" style="text-decoration:none">
-      <span class="w3-text-white w3-xlarge">Hanle Yu</span>
-    </a>
+</head>
+<body class="site">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">Hanle Yu</a>
+    <nav class="topnav">
+      <a href="index.html" class="active">Home</a>
+    </nav>
   </div>
-</div>
-<br>
-<br>
+</header>
 
-<!-- Page Container -->
-<div class="w3-content w3-margin-top " style="max-width:1400px">
-  <!-- The Grid -->
-  <div class="w3-row-padding">
-  
-    <!-- Left Column -->
-    <div class="w3-third">
-    
-      <div class="w3-light-blue w3-text-black w3-card-4">
-        <div class="w3-display-container">
-          <img src="/images/my_photo1.jpg" style="width:100%" alt="Peter">
-          <div class="w3-display-bottomleft w3-container w3-text-white">
-            <h1>Hanle Yu</h1>
-          </div>
+<main class="page">
+  <div class="layout">
+
+    <aside class="profile-card">
+      <img src="/images/my_photo1.jpg" alt="Hanle Yu" class="avatar">
+      <div class="profile-body">
+        <h1>Hanle Yu</h1>
+        <p class="role">Engineer</p>
+        <ul class="contact">
+          <li><i class="fa fa-home"></i><span>Beijing, China</span></li>
+          <li><i class="fa fa-envelope"></i><span>peteryuhanle@gmail.com</span></li>
+          <li><i class="fa fa-phone"></i><span>+86 130 1110 6720</span></li>
+        </ul>
+
+        <h2 class="side-title">Skills</h2>
+        <div class="skill">
+          <div class="skill-head"><span>Raspberry Pi</span><span>80%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:80%"></div></div>
         </div>
-        <div class="w3-container">
-          <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>Engineer</p>
-          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Beijing, China</p>
-          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>peteryuhanle@gmail.com</p>
-          <p><i class="fa fa-phone fa-fw w3-margin-right w3-large w3-text-teal"></i>+86 13011106720</p>
-          <hr>
-
-          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-          <p>Raspberry Pi</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">80%</div>
-          </div>
-          <p>Arduino</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:75%">
-              <div class="w3-center w3-text-white">75%</div>
-            </div>
-          </div>
-          <p>Python</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:75%">75%</div>
-          </div>
-	  <p>C</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:60%">60%</div>
-          </div>
-          <p>C++</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-          </div>
-          <hr>
-
-          <p class="w3-large w3-text-theme"><b><i class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Languages</b></p>
-          <p>Chinese</p>
-          <div class="w3-light-grey w3-round-xlarge">
-            <div class="w3-round-xlarge w3-teal" style="height:26px;width:100%"></div>
-          </div>
-          <p>English</p>
-          <div class="w3-light-grey w3-round-xlarge">
-            <div class="w3-round-xlarge w3-teal" style="height:26px;width:85%"></div>
-          </div>
-          <hr>
-	  
-	  
+        <div class="skill">
+          <div class="skill-head"><span>Arduino</span><span>75%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:75%"></div></div>
         </div>
-      </div><br>
+        <div class="skill">
+          <div class="skill-head"><span>Python</span><span>75%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>C</span><span>60%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:60%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>C++</span><span>50%</span></div>
+          <div class="bar"><div class="bar-fill" style="width:50%"></div></div>
+        </div>
 
-    <!-- End Left Column -->
-    </div>
-
-    <!-- Right Column -->
-    <div class="w3-twothird">
-      
-	<div class="w3-container w3-card w3-light-blue">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Rensselaer Polytechnic Institude</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2017 - 2021</h6>
-          <p>Major: Electrical Engineering</p>
-	  <p>Bachelor Degree of Engineering</p>
+        <h2 class="side-title">Languages</h2>
+        <div class="skill">
+          <div class="skill-head"><span>Chinese</span><span>Native</span></div>
+          <div class="bar"><div class="bar-fill" style="width:100%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>English</span><span>Fluent</span></div>
+          <div class="bar"><div class="bar-fill" style="width:85%"></div></div>
         </div>
       </div>
-      <br>
-      <div class="w3-container w3-card w3-light-blue w3-margin-bottom">
-        <h2 class="w3-text-teal w3-padding-16"><i class="fa fa-flask fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Experiment</h2>
-        <div class="w3-container">
-	  <h5 class="w3-opacity"><b> Design on Manufactory Wire Cutter </b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Jan 2019 - May 2019</h6>
-          <ul> 
-	    <li>Developed a circuit board and connected it to a mechanical trolley with compass sensor and ranger sensor, which could detect the distance to the target and the position of the mechanical trolley.</li>
-	    <li>Used PWM and I2C to control sensors and wheels of the trolley to let it move to the targeted position.</li>
-	    <li>Used Waveform engine to detect the output of a PIN to check whether the PIN was working.</li>
-	    <li>Sorted out the output of compass and ranger by Python to finish the lab report.</li>
-	  </ul>
-	  <h5 class="w3-opacity"><b> Design on Manufactory Wire Cutter </b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2019 - Dec 2019</h6>
-          <ul> 
-	    <li>Designed a wire cutter to cut wires for manufacture use called Printer Filament Measuring Device(PFMD).</li>
-	    <li>Used logic programming with C language and Arduino Web editor to let users drag a desired length and number of wire out from coil through the user interface, with an error of length less than 0.5 centimeter.</li>
-	    <li>Achieved the final circuit by using four push buttons, one knob, a four-digit seven segment screen to show the distance of the wire, a motor that could drag coil and a microprocessor to program.</li>
-	    <li>Draw a basic diagram of the machine with NX CAD and achieved the final product using injection molding.</li>
-	    <li>The final product won the highest votes among all the products in the course, with entrepreneurs and professors as judges in the final presentation.</li>
-	  </ul>
-          <h5 class="w3-opacity"><b> Design on Smart Window Machine </b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2020 - Dec 2020</h6>
-          <ul>
-	    <li>Designed a smart window machine controlled by a motor that could autonomously open and close with the change of humidity, temperature, UV lights, and sounds.</li>
-	    <li>Designed the user interface that could display the temperature and humidity on an LCD screen.</li>
-	    <li>Used Arduino Uno with its analog inputs, digital inputs, and outputs, I2C bus to control the push button, the slide switch, and the knob to control the LCD screen and NHT11.</li>
-	    <li>Collected information from team members and composed a weekly report; combined the final codes to achieve all the functions on the Smart Window.</li>
-	  </ul>
+    </aside>
 
+    <section class="content">
+
+      <div class="card">
+        <h2 class="card-title"><i class="fa fa-certificate"></i>Education</h2>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">2017 &ndash; 2021</div>
+            <h3>Rensselaer Polytechnic Institute</h3>
+            <p>Bachelor of Engineering &middot; Major in Electrical Engineering</p>
+          </div>
         </div>
       </div>
-      <div class="w3-container w3-card w3-light-blue w3-margin-bottom">
-        <h2 class="w3-text-teal w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b> Research Engineer / Beijing S.P.L Wire & Cable Co.,Ltd</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>May 2019 - July 2019</h6>
-          <ul>
-	    <li>Checked the required performance of a given wire and planned the list of testing projects.</li>
-	    <li>Operated Freezer and Heating machine to evaluate whether the wire could withstand the temperature in required times.</li>
-	    <li>Operated Grinding and Dragging machine to evaluate the maximum forces that the wire could withstand.</li>
-	    <li>Analyzed the experimental results and generated the corresponding reports.</li>
-	  </ul>
+
+      <div class="card">
+        <h2 class="card-title"><i class="fa fa-flask"></i>Projects</h2>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">SEP 2020 &ndash; DEC 2020</div>
+            <h3>Smart Window Machine</h3>
+            <ul>
+              <li>Designed a smart window machine controlled by a motor that could autonomously open and close with the change of humidity, temperature, UV lights, and sounds.</li>
+              <li>Designed the user interface that could display the temperature and humidity on an LCD screen.</li>
+              <li>Used Arduino Uno with its analog inputs, digital inputs, and outputs, I2C bus to control the push button, the slide switch, and the knob to control the LCD screen and NHT11.</li>
+              <li>Collected information from team members and composed a weekly report; combined the final codes to achieve all the functions on the Smart Window.</li>
+            </ul>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">SEP 2019 &ndash; DEC 2019</div>
+            <h3>Printer Filament Measuring Device (PFMD)</h3>
+            <ul>
+              <li>Designed a wire cutter to cut wires for manufacture use called Printer Filament Measuring Device (PFMD).</li>
+              <li>Used logic programming with C language and Arduino Web editor to let users drag a desired length and number of wire out from coil through the user interface, with an error of length less than 0.5 centimeter.</li>
+              <li>Achieved the final circuit by using four push buttons, one knob, a four-digit seven segment screen to show the distance of the wire, a motor that could drag coil and a microprocessor to program.</li>
+              <li>Draw a basic diagram of the machine with NX CAD and achieved the final product using injection molding.</li>
+              <li>The final product won the highest votes among all the products in the course, with entrepreneurs and professors as judges in the final presentation.</li>
+            </ul>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">JAN 2019 &ndash; MAY 2019</div>
+            <h3>Sensor-Guided Navigation Trolley</h3>
+            <ul>
+              <li>Developed a circuit board and connected it to a mechanical trolley with compass sensor and ranger sensor, which could detect the distance to the target and the position of the mechanical trolley.</li>
+              <li>Used PWM and I2C to control sensors and wheels of the trolley to let it move to the targeted position.</li>
+              <li>Used Waveform engine to detect the output of a PIN to check whether the PIN was working.</li>
+              <li>Sorted out the output of compass and ranger by Python to finish the lab report.</li>
+            </ul>
+          </div>
         </div>
       </div>
-      <br>
 
+      <div class="card">
+        <h2 class="card-title"><i class="fa fa-suitcase"></i>Work Experience</h2>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-date">MAY 2019 &ndash; JUL 2019</div>
+            <h3>Research Engineer &middot; Beijing S.P.L Wire &amp; Cable Co., Ltd</h3>
+            <ul>
+              <li>Checked the required performance of a given wire and planned the list of testing projects.</li>
+              <li>Operated Freezer and Heating machine to evaluate whether the wire could withstand the temperature in required times.</li>
+              <li>Operated Grinding and Dragging machine to evaluate the maximum forces that the wire could withstand.</li>
+              <li>Analyzed the experimental results and generated the corresponding reports.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
-    <!-- End Right Column -->
-    </div>
-    
-  <!-- End Grid -->
+    </section>
+
   </div>
-  
-  <!-- End Page Container -->
-</div>
+</main>
 
-<footer class="w3-container w3-teal w3-center w3-margin-top">
-  <p>Find me on social media.</p>
-  <a id="wechat" style="text-decoration:none" onclick="mypop()" class="fa fa-weixin w3-hover-opacity popup"><img class="popupimg" id="QRcode" src= "/images/QRcode.jpg"></img></a>
-  <a id="instagram" style="text-decoration:none" onclick="mypop2()" class="fa fa-instagram w3-hover-opacity popup"><img class="popupimg" id="insQRcode" src="/images/insQRcode.jpg"></img></a>
-  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-
-
+<footer class="footer">
+  <p>Find me on social media</p>
+  <div class="social">
+    <a id="wechat" onclick="mypop()" class="popup" title="WeChat"><i class="fa fa-weixin"></i><img class="popupimg" id="QRcode" src="/images/QRcode.jpg" alt="WeChat QR"></a>
+    <a id="instagram" onclick="mypop2()" class="popup" title="Instagram"><i class="fa fa-instagram"></i><img class="popupimg" id="insQRcode" src="/images/insQRcode.jpg" alt="Instagram QR"></a>
+  </div>
 </footer>
+
 <script>
-// When the user clicks on div, open the popup
 function mypop() {
   var popup = document.getElementById("QRcode")
   popup.classList.toggle("show");
