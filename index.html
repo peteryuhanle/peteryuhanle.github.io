@@ -43,30 +43,34 @@
 
   <section id="about" class="section">
     <h2 class="section-title">Technical Skills</h2>
-    <div class="chips">
-      <span class="chip">AUTOSAR OS</span>
-      <span class="chip">Vector OS</span>
-      <span class="chip">Task Scheduler</span>
-      <span class="chip">Memory Protection</span>
-      <span class="chip">Timing Protection</span>
-      <span class="chip">HSM</span>
-      <span class="chip">Crypto Driver</span>
-      <span class="chip">SecOC</span>
-      <span class="chip">Freshness Value Management</span>
-      <span class="chip">Key Management</span>
-      <span class="chip">Secure Boot</span>
-      <span class="chip">OEM Integration</span>
-      <span class="chip">OTA</span>
-      <span class="chip">EB tresos</span>
-      <span class="chip">DaVinci</span>
-      <span class="chip">QAC</span>
-      <span class="chip">Test Automation</span>
-      <span class="chip">Toolchain Development</span>
-      <span class="chip">ARM Cortex-R52</span>
-      <span class="chip">TC397</span>
-      <span class="chip">THA6206</span>
-      <span class="chip">C</span>
-      <span class="chip">Python</span>
+    <div class="chips-marquee">
+      <div class="chips-track">
+        <div class="chips">
+          <span class="chip">AUTOSAR OS</span>
+          <span class="chip">Vector OS</span>
+          <span class="chip">Task Scheduler</span>
+          <span class="chip">Memory Protection</span>
+          <span class="chip">Timing Protection</span>
+          <span class="chip">HSM</span>
+          <span class="chip">Crypto Driver</span>
+          <span class="chip">SecOC</span>
+          <span class="chip">Freshness Value Management</span>
+          <span class="chip">Key Management</span>
+          <span class="chip">Secure Boot</span>
+          <span class="chip">OEM Integration</span>
+          <span class="chip">OTA</span>
+          <span class="chip">EB tresos</span>
+          <span class="chip">DaVinci</span>
+          <span class="chip">QAC</span>
+          <span class="chip">Test Automation</span>
+          <span class="chip">Toolchain Development</span>
+          <span class="chip">ARM Cortex-R52</span>
+          <span class="chip">TC397</span>
+          <span class="chip">THA6206</span>
+          <span class="chip">C</span>
+          <span class="chip">Python</span>
+        </div>
+      </div>
     </div>
     <div class="lang-row">
       <div class="lang">
@@ -228,6 +232,20 @@
     apply(next);
     try { localStorage.setItem(KEY, next); } catch (e) {}
   });
+})();
+
+/* Technical Skills 自动横向滚动：克隆第二份内容实现无缝循环 */
+(function () {
+  var marquee = document.querySelector(".chips-marquee");
+  var track = marquee && marquee.querySelector(".chips-track");
+  var base = track && track.querySelector(".chips");
+  if (!marquee || !track || !base) return;
+
+  var clone = base.cloneNode(true);
+  clone.classList.add("chips-clone");
+  clone.setAttribute("aria-hidden", "true");
+  track.appendChild(clone);
+  marquee.classList.add("is-ready");
 })();
 
 (function () {
