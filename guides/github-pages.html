@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>从 0 到 1：用 GitHub Pages 免费做一个自己的网页 — Guides — Hanle Yu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="不用买服务器、不用装 Git，从注册账号到网页上线，一步步用 GitHub Pages 免费做出你的个人主页。全程网页端操作，附真实截图。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d9488'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/own.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/index.html" class="brand">Hanle Yu</a>
+    <nav class="topnav">
+      <a href="/index.html">Home</a>
+      <a href="/resume.html">Resume</a>
+      <a href="/guides.html" class="active">Guides</a>
+      <a href="/notes.html">Notes</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4 1.4M17.7 19.1l1.4-1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <a class="back-link" href="/guides.html">&larr; 返回 Guides</a>
+
+  <article class="prose">
+    <h1>从 0 到 1：用 GitHub Pages 免费做一个自己的网页</h1>
+    <p class="prose-meta">约 15 分钟 · 更新于 2026-12-05 · 全程网页端操作，不需要装 Git</p>
+
+    <p>你现在看到的这个网站，没有花一分钱：没有服务器、没有域名费用、没有建站工具订阅。它就托管在 <strong>GitHub Pages</strong> 上——GitHub 给每个账号免费送一个静态网站托管服务。</p>
+    <p>这篇文章从「连账号都没有」开始，到你拥有一个能发给别人看的网址为止。每一步都配了真实界面截图，照着做就行。</p>
+
+    <h2 id="what">先搞清楚这个方案能给你什么</h2>
+    <ul>
+      <li><strong>一个永久免费的网址</strong>：<code>https://你的用户名.github.io</code>，自带 HTTPS 证书。</li>
+      <li><strong>不限制次数</strong>：公开仓库托管公开网站，免费额度对个人主页来说用不完。</li>
+      <li><strong>纯静态</strong>：放 HTML / CSS / JS / 图片都可以，但不能跑后端（数据库、登录这类不行）。</li>
+      <li><strong>版本管理顺手带走</strong>：每次改动都有历史记录，改坏了随时回退。</li>
+    </ul>
+    <div class="prose-note">
+      <strong>适合谁：</strong>想有一个「自己的地方」放简历、作品集、博客的人。如果你只想发朋友圈式的动态，写小红书更合适；想沉淀给人看，才值得建站。
+    </div>
+
+    <h2 id="signup">第一步：注册一个 GitHub 账号</h2>
+    <p>打开 <a href="https://github.com/" target="_blank" rel="noopener">github.com</a>，这是全球最大的代码托管平台，你的网页文件将存放在这里。</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/01-github-home.png" alt="GitHub 首页" loading="lazy">
+      <figcaption>GitHub 官网首页，右上角 Sign up 是注册入口</figcaption>
+    </figure>
+    <p>点击右上角 <strong>Sign up</strong>，只需要填邮箱、设密码、起用户名三步。注册过程中会有人机验证，跟着提示做即可。注册完成后的登录页长这样：</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/02-signup.png" alt="GitHub 登录页" loading="lazy">
+      <figcaption>GitHub 登录页：注册和登录共用这个入口</figcaption>
+    </figure>
+    <div class="prose-note">
+      <strong>用户名要认真选。</strong>它会直接出现在你的网址里：<code>username.github.io</code>。注册后就固定了（虽然可以改，但旧链接会失效）。
+    </div>
+
+    <h2 id="new-repo">第二步：新建一个「特殊名字」的仓库</h2>
+    <p>登录之后，点击页面右上角的 <strong>+</strong> 号，选择 <strong>New repository</strong>（新建仓库）。仓库（repository）就是一个存放文件的空间，类似于网盘的一个文件夹。</p>
+    <p>关键的一步来了：<strong>仓库名必须严格写成 <code>你的用户名.github.io</code></strong>。比如用户名是 <code>peteryuhanle</code>，仓库名就是 <code>peteryuhanle.github.io</code>。GitHub 看到这个名字，就知道这个仓库是要作为你的个人网站发布，别的任何名字都不会触发托管。</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/03-new-repo.png" alt="GitHub 新建仓库页面" loading="lazy">
+      <figcaption>新建仓库：仓库名 = 用户名.github.io，保持 Public，其余不用动</figcaption>
+    </figure>
+    <p>其他选项保持默认：<strong>Public</strong>（公开，Pages 免费版要求公开）、不勾选任何初始化文件。拉到页面底部点绿色的 <strong>Create repository</strong> 按钮。</p>
+
+    <h2 id="first-page">第三步：上传你的第一个网页</h2>
+    <p>仓库建好后会跳到仓库页面。现在它是个空仓库，GitHub 会提示你「quick setup」。我们不用命令行，直接在网页上创建文件。</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/04-repo-page.png" alt="GitHub 空仓库页面" loading="lazy">
+      <figcaption>刚建好的仓库页面，通过 Add file 添加文件</figcaption>
+    </figure>
+    <p>点击 <strong>Add file → Create new file</strong>（或上传本地写好的文件就用 Upload files）：</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/05-upload.png" alt="GitHub 上传文件页面" loading="lazy">
+      <figcaption>Upload files：把本地文件拖进来就行，适合已经有网页文件的情况</figcaption>
+    </figure>
+    <p>把文件命名为 <code>index.html</code>——<strong>这个名字必须是 index.html</strong>，它是网站的默认首页。粘贴下面这段最小可用的代码：</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;我的个人主页&lt;/title&gt;
+  &lt;style&gt;
+    body {
+      margin: 0; min-height: 100vh;
+      display: grid; place-items: center;
+      background: #0b1220; color: #e5e7eb;
+      font-family: "Microsoft YaHei", sans-serif;
+    }
+    h1 { font-size: 42px; margin: 0 0 12px; }
+    p  { color: #94a3b8; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main style="text-align:center"&gt;
+    &lt;h1&gt;你好，我是 XXX&lt;/h1&gt;
+    &lt;p&gt;这是我的第一个网页，托管在 GitHub Pages 上。&lt;/p&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    <p>拉到底部点 <strong>Commit changes</strong>（提交更改），文件就保存进仓库了。</p>
+
+    <h2 id="deploy">第四步：等 GitHub 自动部署</h2>
+    <p>你不需要手动点任何「发布」按钮。文件一提交，GitHub 会自动启动一个构建流程，把仓库内容发布成网站。</p>
+    <p>在仓库顶部的 <strong>Actions</strong> 标签页可以看到进度：</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/08-actions.png" alt="GitHub Actions 部署记录" loading="lazy">
+      <figcaption>Actions 页面：pages build and deployment 任务，绿勾 = 部署完成</figcaption>
+    </figure>
+    <p>第一次部署通常 1～2 分钟。看到绿色的 ✅ 就说明你的网站已经上线了。</p>
+
+    <h2 id="visit">第五步：打开你的网址</h2>
+    <p>浏览器访问 <code>https://你的用户名.github.io</code>——如果这一步打不开或者还是 404，先等一分钟再刷新（部署有延迟，浏览器也有缓存）。</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/09-result.png" alt="上线后的个人主页" loading="lazy">
+      <figcaption>上线效果：本站的入口页，就是用这套流程发布的</figcaption>
+    </figure>
+    <p>到这里，你的网站已经永久上线，任何人都可以通过这个链接访问。把这个网址写进简历、发在小红书简介里，都是可以的。</p>
+
+    <h2 id="update">第六步：以后怎么更新</h2>
+    <p>日常更新最简单的方式还是网页端：打开仓库里的 <code>index.html</code>，点击文件右上角的铅笔图标 ✏️ 直接编辑，改完点 Commit changes，一分钟后新内容自动上线。</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/06-edit.png" alt="GitHub 网页端在线编辑" loading="lazy">
+      <figcaption>网页端在线编辑：点铅笔图标，改完提交即可</figcaption>
+    </figure>
+    <p>等页面多起来（多个 HTML、CSS、图片），网页端管理就不方便了。这时再装 <a href="https://git-scm.com/" target="_blank" rel="noopener">Git</a> + <a href="https://desktop.github.com/" target="_blank" rel="noopener">GitHub Desktop</a>，在本地写好整个文件夹后一键推送。本站就是这样维护的——先在本地把整个站点写完，再整体提交。</p>
+
+    <h2 id="check">如果没上线，按这个顺序排查</h2>
+    <p>打开仓库的 <strong>Settings → Pages</strong>，确认这几项：</p>
+    <figure class="prose-figure">
+      <img src="/images/guide/07-pages-settings.png" alt="GitHub Pages 设置页" loading="lazy">
+      <figcaption>Settings → Pages：确认部署来源是 main 分支</figcaption>
+    </figure>
+    <ul>
+      <li><strong>Source</strong> 是否为 <code>Deploy from a branch</code>，Branch 是否选中了 <code>main</code> / <code>(root)</code>。没选的话手动选一下点 Save。</li>
+      <li><strong>仓库名拼写</strong>是否与用户名完全一致（多一个字母、少一个点都不行）。</li>
+      <li><strong>首页文件</strong>是否在仓库根目录且叫 <code>index.html</code>（不是 <code>Index.html</code>、不是放在子文件夹里）。</li>
+      <li>改完设置后再去 Actions 看有没有新的部署任务跑起来。</li>
+    </ul>
+
+    <h2 id="next">做完之后，值得继续折腾的</h2>
+    <ul>
+      <li><strong>加访问统计</strong>：想知道多少人看过你的主页，看这篇 <a href="/guides/analytics.html">给个人主页加访问统计</a>，不蒜子一行代码就能看到浏览量。</li>
+      <li><strong>绑自己的域名</strong>：不想用 github.io 域名，可以花几十块一年买个域名解析过来（教程写作中）。</li>
+      <li><strong>内容比样式重要</strong>：主页只是壳，简历、作品、教程这些「内容」才是让人收藏你的理由。先把想放的东西列个清单，再动手做页面。</li>
+    </ul>
+
+    <div class="prose-note">
+      <strong>一句话总结：</strong>注册账号 → 建一个「用户名.github.io」仓库 → 放一个 index.html → 等两分钟 → 网址上线。整个过程免费，从点击注册到看到自己的网页，快的话不到半小时。
+    </div>
+  </article>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Hanle Yu &middot; <a href="mailto:757041254@qq.com">757041254@qq.com</a></p>
+  <p class="footer-stat">Views <span id="busuanzi_value_site_pv">-</span> &middot; Visitors <span id="busuanzi_value_site_uv">-</span></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="/js/main.js"></script>
+<script async src="https://cdn.busuanzi.cc/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>

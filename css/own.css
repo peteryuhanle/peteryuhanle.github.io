@@ -745,6 +745,32 @@ body {
   color: var(--body-c);
 }
 
+/* Tutorial screenshots */
+.prose-figure {
+  margin: 20px 0 26px;
+}
+
+.prose-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="dark"] .prose-figure img {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.prose-figure figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 .back-link {
   display: inline-block;
   margin-bottom: 22px;
