@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Hanle Yu — Senior Embedded Engineer</title>
+<title data-title-en="Hanle Yu — Senior Embedded Engineer" data-title-zh="Hanle Yu · 个人主页">Hanle Yu — Senior Embedded Engineer</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Hanle Yu — Senior embedded engineer in automotive MCU, HSM adaptation and AUTOSAR OS. Resume, technical guides and notes.">
@@ -14,11 +14,12 @@
   <div class="topbar-inner">
     <a href="/index.html" class="brand">Hanle Yu</a>
     <nav class="topnav">
-      <a href="/index.html" class="active">Home</a>
-      <a href="/resume.html">Resume</a>
-      <a href="/guides.html">Guides</a>
-      <a href="/notes.html">Notes</a>
+      <a href="/index.html" class="active" data-en="Home" data-zh="首页">Home</a>
+      <a href="/resume.html" data-en="Resume" data-zh="简历">Resume</a>
+      <a href="/guides.html" data-en="Guides" data-zh="指南">Guides</a>
+      <a href="/notes.html" data-en="Notes" data-zh="笔记">Notes</a>
     </nav>
+    <button id="langToggle" class="lang-btn" aria-label="Switch language" title="切换语言 / Switch language">EN</button>
     <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
       <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4 1.4M17.7 19.1l1.4-1.4M6.3 17.7l-1.4 1.4"/></svg>
       <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -29,13 +30,13 @@
 <main class="hub">
 
   <div class="hub-intro">
-    <p class="hub-kicker">Hello, I&rsquo;m</p>
+    <p class="hub-kicker" data-en="Hello, I&rsquo;m" data-zh="你好，我是">Hello, I&rsquo;m</p>
     <h1>Hanle Yu</h1>
-    <p class="hub-role">Senior Embedded Engineer &middot; Automotive MCU / HSM / AUTOSAR OS</p>
-    <p class="hub-bio">I build automotive-grade embedded software &mdash; HSM adaptation for controllers and OEMs, SecOC freshness value management and AUTOSAR OS on ARM Cortex-R52 platforms &mdash; plus the developer tooling around it. This site collects my resume, the guides I wrote and the notes I share.</p>
+    <p class="hub-role" data-en="Senior Embedded Engineer &middot; Automotive MCU / HSM / AUTOSAR OS" data-zh="资深嵌入式工程师 · 车规 MCU / HSM / AUTOSAR OS">Senior Embedded Engineer &middot; Automotive MCU / HSM / AUTOSAR OS</p>
+    <p class="hub-bio" data-en="I build automotive-grade embedded software &mdash; HSM adaptation for controllers and OEMs, SecOC freshness value management and AUTOSAR OS on ARM Cortex-R52 platforms &mdash; plus the developer tooling around it. This site collects my resume, the guides I wrote and the notes I share." data-zh="我做车规级嵌入式软件——面向控制器与主机厂的 HSM 适配、SecOC 新鲜值管理、基于 ARM Cortex-R52 的 AUTOSAR OS，以及配套的开发者工具。这个站点收录我的简历、写过的教程和分享的笔记。">I build automotive-grade embedded software &mdash; HSM adaptation for controllers and OEMs, SecOC freshness value management and AUTOSAR OS on ARM Cortex-R52 platforms &mdash; plus the developer tooling around it. This site collects my resume, the guides I wrote and the notes I share.</p>
     <div class="hub-actions">
-      <button class="btn primary" id="copyEmail" type="button" data-email="757041254@qq.com">Get in touch</button>
-      <a class="btn ghost" href="/resume.html">View resume</a>
+      <button class="btn primary" id="copyEmail" type="button" data-email="757041254@qq.com" data-en="Get in touch" data-zh="联系我">Get in touch</button>
+      <a class="btn ghost" href="/resume.html" data-en="View resume" data-zh="查看简历">View resume</a>
     </div>
   </div>
 
@@ -43,10 +44,10 @@
 
     <a class="hub-card" href="/resume.html">
       <div class="hub-card-top">
-        <h2>Resume</h2>
+        <h2 data-en="Resume" data-zh="简历">Resume</h2>
         <span class="hub-card-arrow">&rarr;</span>
       </div>
-      <p>Work experience, technical skills, education and earlier coursework projects.</p>
+      <p data-en="Work experience, technical skills, education and earlier coursework projects." data-zh="工作经历、技术栈、教育背景与早期的课程项目。">Work experience, technical skills, education and earlier coursework projects.</p>
       <div class="hub-card-meta">
         <span class="hub-tag">Bosch ETAS</span>
         <span class="hub-tag">HSM / SecOC</span>
@@ -56,27 +57,27 @@
 
     <a class="hub-card" href="/guides.html">
       <div class="hub-card-top">
-        <h2>Guides</h2>
+        <h2 data-en="Guides" data-zh="指南">Guides</h2>
         <span class="hub-card-arrow">&rarr;</span>
       </div>
-      <p>Step-by-step notes on building a personal site: hosting, custom domain, analytics, dark mode.</p>
+      <p data-en="Step-by-step notes on building a personal site: hosting, custom domain, analytics, dark mode." data-zh="从零搭建个人网站的实操笔记：托管、域名、访问统计、暗色模式。">Step-by-step notes on building a personal site: hosting, custom domain, analytics, dark mode.</p>
       <div class="hub-card-meta">
         <span class="hub-tag">GitHub Pages</span>
-        <span class="hub-tag">Domain</span>
-        <span class="hub-tag">Analytics</span>
+        <span class="hub-tag" data-en="Domain" data-zh="域名">Domain</span>
+        <span class="hub-tag" data-en="Analytics" data-zh="访问统计">Analytics</span>
       </div>
     </a>
 
     <a class="hub-card" href="/notes.html">
       <div class="hub-card-top">
-        <h2>Notes</h2>
+        <h2 data-en="Notes" data-zh="笔记">Notes</h2>
         <span class="hub-card-arrow">&rarr;</span>
       </div>
-      <p>Short posts I share on Xiaohongshu &mdash; career, embedded software and study abroad.</p>
+      <p data-en="Short posts I share on Xiaohongshu &mdash; career, embedded software and study abroad." data-zh="我在小红书分享的短内容——职业发展、嵌入式软件与留学生活。">Short posts I share on Xiaohongshu &mdash; career, embedded software and study abroad.</p>
       <div class="hub-card-meta">
         <span class="hub-tag">小红书</span>
-        <span class="hub-tag">Career</span>
-        <span class="hub-tag">Study abroad</span>
+        <span class="hub-tag" data-en="Career" data-zh="职业">Career</span>
+        <span class="hub-tag" data-en="Study abroad" data-zh="留学">Study abroad</span>
       </div>
     </a>
 
@@ -85,10 +86,10 @@
         <h2>GitHub</h2>
         <span class="hub-card-arrow">&nearr;</span>
       </div>
-      <p>Source of this site and my other repositories.</p>
+      <p data-en="Source of this site and my other repositories." data-zh="本站的源码和我其他的仓库。">Source of this site and my other repositories.</p>
       <div class="hub-card-meta">
         <span class="hub-tag">@peteryuhanle</span>
-        <span class="hub-tag">This site</span>
+        <span class="hub-tag" data-en="This site" data-zh="本站">This site</span>
       </div>
     </a>
 
@@ -98,7 +99,7 @@
 
 <footer class="footer">
   <p>&copy; 2026 Hanle Yu &middot; <a href="mailto:757041254@qq.com">757041254@qq.com</a></p>
-  <p class="footer-stat">Views <span id="busuanzi_value_site_pv">-</span> &middot; Visitors <span id="busuanzi_value_site_uv">-</span></p>
+  <p class="footer-stat"><span data-en="Views" data-zh="浏览量">Views</span> <span id="busuanzi_value_site_pv">-</span> &middot; <span data-en="Visitors" data-zh="访客数">Visitors</span> <span id="busuanzi_value_site_uv">-</span></p>
 </footer>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>

@@ -45,8 +45,9 @@
   var toast = document.getElementById("toast");
   if (!copyBtn || !toast) return;
   var toastTimer = null, labelTimer = null;
-  var LABEL = copyBtn.textContent;
   var EMAIL = copyBtn.getAttribute("data-email") || "";
+
+  function lang() { return window.__lang || "en"; }
 
   function showToast(msg) {
     toast.textContent = msg;
@@ -74,13 +75,59 @@
   }
 
   copyBtn.addEventListener("click", function () {
+    var zh = lang() === "zh";
     copyText(EMAIL).then(function () {
-      showToast("Email copied \u2713  " + EMAIL);
-      copyBtn.textContent = "Copied \u2713";
+      showToast((zh ? "已复制邮箱 \u2713  " : "Email copied \u2713  ") + EMAIL);
+      copyBtn.textContent = zh ? "已复制 \u2713" : "Copied \u2713";
       clearTimeout(labelTimer);
-      labelTimer = setTimeout(function () { copyBtn.textContent = LABEL; }, 2200);
+      labelTimer = setTimeout(function () {
+        if (window.applyLang) window.applyLang(lang());
+      }, 2200);
     }).catch(function () {
-      showToast("Copy failed \u2014 " + EMAIL);
+      showToast((zh ? "复制失败，邮箱是 " : "Copy failed \u2014 ") + EMAIL);
     });
+  });
+})();
+
+/* ---- 4) 中英文切换：元素带 data-zh / data-en 双语属性，按钮切换 + localStorage 记忆 ---- */
+(function () {
+  var root = document.documentElement;
+  var KEY = "lang";
+  var btn = document.getElementById("langToggle");
+  if (!btn) return;
+
+  function detect() {
+    try {
+      var saved = localStorage.getItem(KEY);
+      if (saved === "zh" || saved === "en") return saved;
+    } catch (e) {}
+    return (navigator.language || "en").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+  }
+
+  function apply(lang) {
+    if (lang !== "zh" && lang !== "en") lang = "en";
+    root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+    var nodes = document.querySelectorAll("[data-en]");
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      var v = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
+      if (v === null) continue;
+      if (el.textContent !== v) el.textContent = v;
+    }
+    var tEl = document.querySelector("title");
+    var t = tEl && tEl.getAttribute(lang === "zh" ? "data-title-zh" : "data-title-en");
+    if (t) document.title = t;
+    btn.textContent = lang === "zh" ? "EN" : "中文";
+    btn.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换到中文");
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    window.__lang = lang;
+    document.dispatchEvent(new CustomEvent("langchange", { detail: { lang: lang } }));
+  }
+
+  window.applyLang = apply;
+  apply(detect());
+
+  btn.addEventListener("click", function () {
+    apply(window.__lang === "zh" ? "en" : "zh");
   });
 })();
