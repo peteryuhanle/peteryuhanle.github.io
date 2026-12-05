@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>Guides — Hanle Yu</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="个人主页搭建指南：GitHub Pages 托管、绑定自己的域名、添加访问统计、实现暗色模式。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230d9488'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/own.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="/index.html" class="brand">Hanle Yu</a>
+    <nav class="topnav">
+      <a href="/index.html">Home</a>
+      <a href="/resume.html">Resume</a>
+      <a href="/guides.html" class="active">Guides</a>
+      <a href="/notes.html">Notes</a>
+    </nav>
+    <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode" title="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4 1.4M17.7 19.1l1.4-1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="page-wrap">
+
+  <div class="page-head">
+    <h1>Guides · 主页搭建指南</h1>
+    <p>这个站点本身就是按下面这些步骤搭出来的。每篇都是能直接照着做的完整流程，不写原理只写操作。</p>
+  </div>
+
+  <div class="item-list">
+
+    <a class="item" href="/guides/analytics.html">
+      <div class="item-meta">
+        <span class="item-badge">已发布</span>
+        <span>约 6 分钟</span>
+      </div>
+      <h2>给个人主页加访问统计</h2>
+      <p>用不蒜子 5 分钟看到访问量，再用 Umami 看来源渠道、地域和设备。附国内可用的方案对比。</p>
+      <div class="item-tags">
+        <span class="hub-tag">不蒜子</span>
+        <span class="hub-tag">Umami</span>
+        <span class="hub-tag">隐私</span>
+      </div>
+    </a>
+
+    <a class="item" href="#">
+      <div class="item-meta">
+        <span class="item-badge">写作中</span>
+        <span>约 5 分钟</span>
+      </div>
+      <h2>给自己的域名绑定 GitHub Pages</h2>
+      <p>买域名、配置 DNS 的 CNAME 记录、开启 HTTPS 强制跳转，以及常见的解析不生效排查。</p>
+      <div class="item-tags">
+        <span class="hub-tag">域名</span>
+        <span class="hub-tag">DNS</span>
+        <span class="hub-tag">HTTPS</span>
+      </div>
+    </a>
+
+    <a class="item" href="#">
+      <div class="item-meta">
+        <span class="item-badge">写作中</span>
+        <span>约 4 分钟</span>
+      </div>
+      <h2>暗色模式怎么做才不闪</h2>
+      <p>CSS 变量 + localStorage + 系统偏好三件套，避免首屏白屏闪烁，附本站的完整实现。</p>
+      <div class="item-tags">
+        <span class="hub-tag">CSS 变量</span>
+        <span class="hub-tag">localStorage</span>
+        <span class="hub-tag">无障碍</span>
+      </div>
+    </a>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Hanle Yu &middot; <a href="mailto:757041254@qq.com">757041254@qq.com</a></p>
+  <p class="footer-stat">Views <span id="busuanzi_value_site_pv">-</span> &middot; Visitors <span id="busuanzi_value_site_uv">-</span></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="/js/main.js"></script>
+<script async src="https://cdn.busuanzi.cc/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+</body>
+</html>

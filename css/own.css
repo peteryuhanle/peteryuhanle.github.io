@@ -490,6 +490,279 @@ body {
   transform: translate(-50%, 0);
 }
 
+/* ===== Hub（入口页）===== */
+.hub {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px 64px;
+}
+
+.hub-intro { max-width: 660px; }
+
+.hub-kicker {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hub h1 {
+  margin: 0 0 12px;
+  font-size: 44px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.hub-role {
+  margin: 0 0 16px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--body-c);
+}
+
+.hub-bio {
+  margin: 0 0 26px;
+  font-size: 15.5px;
+  color: var(--muted);
+}
+
+.hub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 44px;
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.hub-card {
+  display: block;
+  padding: 22px 22px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s;
+}
+
+.hub-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(13, 148, 136, 0.12);
+}
+
+.hub-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.hub-card h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hub-card-arrow {
+  color: var(--accent);
+  font-size: 18px;
+  line-height: 1;
+}
+
+.hub-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.hub-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hub-tag {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--body-c);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ===== Guides / Notes 列表页 ===== */
+.page-wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+
+.page-head { margin-bottom: 32px; }
+
+.page-head h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  letter-spacing: -0.01em;
+}
+
+.page-head p {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--muted);
+}
+
+.item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.item {
+  display: block;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.18s, transform 0.18s;
+}
+
+.item:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.item-badge {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.item h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.item p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+.item-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+/* ===== 教程正文 ===== */
+.prose { max-width: 760px; }
+
+.prose h1 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  letter-spacing: -0.01em;
+}
+
+.prose-meta {
+  margin: 0 0 28px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.prose h2 {
+  margin: 34px 0 12px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.prose p { margin: 0 0 14px; font-size: 15.5px; color: var(--body-c); }
+
+.prose ul, .prose ol {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  color: var(--body-c);
+  font-size: 15.5px;
+}
+
+.prose li { margin-bottom: 7px; }
+
+.prose code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--chip-bg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13.5px;
+}
+
+.prose pre {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  overflow-x: auto;
+}
+
+.prose pre code {
+  padding: 0;
+  background: none;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.prose-note {
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--accent-soft);
+  font-size: 14.5px;
+  color: var(--body-c);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.back-link:hover { text-decoration: underline; }
+
+/* ===== 页脚访问统计 ===== */
+.footer-stat {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
 /* ===== Mobile ===== */
 @media (max-width: 680px) {
   .topnav { display: none; }
@@ -498,4 +771,9 @@ body {
   .section { padding: 22px 20px; }
   .grid { grid-template-columns: 1fr; }
   .toast { bottom: 24px; }
+  .hub { padding: 48px 20px 48px; }
+  .hub h1 { font-size: 32px; }
+  .hub-grid { grid-template-columns: 1fr; }
+  .page-wrap { padding: 40px 20px 56px; }
+  .page-head h1 { font-size: 26px; }
 }
