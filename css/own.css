@@ -806,13 +806,6 @@ body {
 
 .back-link:hover { text-decoration: underline; }
 
-/* ===== 页脚访问统计 ===== */
-.footer-stat {
-  margin: 6px 0 0;
-  font-size: 12.5px;
-  color: var(--muted);
-}
-
 /* ===== Mobile ===== */
 @media (max-width: 680px) {
   .topnav { display: none; }
